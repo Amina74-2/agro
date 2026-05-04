@@ -1,0 +1,86 @@
+name: agrovision
+description: Cartographie du stress hydrique par drone et IA — AgroVision
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # -------------------------------------------------------
+  # Navigation & Architecture
+  # -------------------------------------------------------
+  go_router: ^13.0.0              # Navigation déclarative
+  flutter_riverpod: ^2.4.0        # Gestion d'état reactive (Provider pattern)
+  riverpod_annotation: ^2.3.0
+
+  # -------------------------------------------------------
+  # Réseau & API
+  # -------------------------------------------------------
+  dio: ^5.4.0                     # Client HTTP avec intercepteurs
+  retrofit: ^4.1.0                # Génération des clients API
+  pretty_dio_logger: ^1.3.1       # Logs des requêtes en dev
+
+  # -------------------------------------------------------
+  # Stockage local sécurisé
+  # -------------------------------------------------------
+  flutter_secure_storage: ^9.0.0  # Stockage chiffré du token (Keychain/Keystore)
+  shared_preferences: ^2.2.2      # Préférences utilisateur non-sensibles
+
+  # -------------------------------------------------------
+  # UI / Design
+  # -------------------------------------------------------
+  google_fonts: ^6.1.0            # Polices personnalisées
+  flutter_svg: ^2.0.10            # Support SVG
+  lottie: ^3.0.0                  # Animations Lottie
+  shimmer: ^3.0.0                 # Effet de chargement
+  cached_network_image: ^3.3.1    # Cache images
+
+  # -------------------------------------------------------
+  # Formulaires & Validation
+  # -------------------------------------------------------
+  reactive_forms: ^16.1.1         # Formulaires réactifs avec validation
+
+  # -------------------------------------------------------
+  # Géolocalisation & Cartes
+  # -------------------------------------------------------
+  geolocator: ^11.0.0             # Accès GPS
+  flutter_map: ^6.1.0             # Cartes OpenStreetMap
+
+  # -------------------------------------------------------
+  # Permissions & Médias
+  # -------------------------------------------------------
+  permission_handler: ^11.3.1     # Demande de permissions runtime (notifications, etc.)
+  image_picker: ^1.1.2            # Accès caméra et galerie
+
+  # -------------------------------------------------------
+  # Utilitaires
+  # -------------------------------------------------------
+  intl: ^0.19.0                   # Internationalisation / formatage
+  logger: ^2.0.2+1                # Logs structurés
+  freezed_annotation: ^2.4.1      # Classes immutables (data classes)
+  json_annotation: ^4.8.1         # Sérialisation JSON
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+  # Générateurs de code
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  retrofit_generator: ^8.1.0
+  freezed: ^2.4.5
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
